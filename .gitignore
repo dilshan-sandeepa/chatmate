@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+.venv/
+dist/
+*.egg-info/
+chat_*.md
