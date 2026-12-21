@@ -5,3 +5,7 @@ __pycache__/
 dist/
 *.egg-info/
 chat_*.md
+
+__pycache__/
+*.pyc
+*.db

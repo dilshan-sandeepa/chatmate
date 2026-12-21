@@ -1,0 +1,16 @@
+[
+  {"q": ["what is chatmate", "tell me about this project", "what are you", "what can this chatbot do"],
+   "a": "I'm ChatMate, a hybrid chatbot. Simple things (greetings, maths, dates, jokes, remembering facts about you) are handled by built-in rules; open-ended questions can go to a language model if you've configured an API key."},
+  {"q": ["how does your memory work", "do you remember things", "how do you remember me", "what do you remember"],
+   "a": "Everything is stored in a local SQLite database: full transcripts of each session, a rolling summary of older messages, and long-term facts about you such as your name. Type /facts to see them and /forget to delete them."},
+  {"q": ["is my data private", "where is my data stored", "do you send my data anywhere", "privacy"],
+   "a": "In rules mode nothing leaves your computer. In llm or hybrid mode, the recent conversation and the facts I know about you are sent to the language model API when a question needs it. Your database file stays local."},
+  {"q": ["how do i enable the llm", "how do i use the language model", "how to set api key", "how do i connect claude"],
+   "a": "Set the ANTHROPIC_API_KEY environment variable and start ChatMate with --mode hybrid (rules first, LLM for the rest) or --mode llm (always LLM)."},
+  {"q": ["what modes are there", "what is hybrid mode", "difference between rules and llm mode", "which mode should i use"],
+   "a": "rules: built-in patterns only, fully offline. llm: every message goes to the language model. hybrid: rules answer what they are sure about and everything else goes to the model. Switch any time with /mode."},
+  {"q": ["how do i start a new conversation", "how do i see old chats", "can i resume a conversation"],
+   "a": "Use /new to start a fresh session, /sessions to list old ones and /load <id> to continue one. Your facts carry over between sessions."},
+  {"q": ["how do i delete my data", "how do i make you forget me", "can you forget things"],
+   "a": "Say 'forget everything' or use /forget to clear what I know about you, and /delete <id> to remove a whole conversation."}
+]
