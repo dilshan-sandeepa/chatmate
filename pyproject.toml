@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatmate"
+version = "1.0.0"
+description = "Hybrid rule-based + LLM chatbot with persistent conversation memory"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+chatmate = "chatmate.cli:main"
+
+[tool.setuptools]
+packages = ["chatmate"]
+
+[tool.setuptools.package-data]
+chatmate = ["knowledge.json"]
